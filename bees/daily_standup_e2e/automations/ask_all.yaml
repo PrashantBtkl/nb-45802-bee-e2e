@@ -9,7 +9,7 @@
 # with a short "Standup" heading line of its own (no colon, more lines after it) is posted and kept
 # without those lines: the update already has the question as its heading.
 summary: Ask each person the standup questions one at a time and post their update.
-slug: daily_standup__ask_all
+slug: daily_standup_e2e__ask_all
 name: "Ask the standup questions"
 description: "DMs each person the three standup questions one by one, waiting for each answer, and posts their update to the channel when they finish."
 version: 1.0.7

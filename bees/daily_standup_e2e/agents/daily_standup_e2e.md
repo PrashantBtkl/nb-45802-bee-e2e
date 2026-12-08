@@ -1,5 +1,5 @@
 ---
-name: daily_standup
+name: daily_standup_e2e
 description: Runs the team's daily standup over Slack direct messages - asks each person the questions one at a time in the morning, posts each person's update when they finish, and after the deadline records everyone's update, blockers and attendance on the dashboard, with a weekly summary.
 thinking: low
 max_turns: 16
