@@ -1,4 +1,4 @@
-title: Daily standup
+title: Daily standup E2E
 description: Each person's standup updates word for word, attendance, open blockers, and weekly summaries. Installed with the task agent.
 definition:
   time_from: now-30d
