@@ -5,6 +5,13 @@
 # `daily` stays first: trigger workflows are named by position, and it was the only trigger before 0.4.
 triggers:
   - type: schedule
+    name: morning_nudge
+    params:
+      cron: "0 3 * * *"
+      evidence: "Early run: remind the team the standup is coming."
+    dedupe: "morning_nudge"
+    window: 1h
+  - type: schedule
     name: daily
     params:
       cron: "15 18 * * *"
