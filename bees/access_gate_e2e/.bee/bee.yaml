@@ -1,0 +1,17 @@
+schema: bee/v1
+name: access_gate_e2e
+display_name: Access Gate E2E
+version: 0.1.0
+description: Throwaway task agent for checking that an update which adds access waits for the admin's consent. Version 0.1.0 reaches nothing; 0.2.0 asks to read Argo CD.
+author: { name: Nudgebee }
+
+install:
+  account_types: [k8s]
+
+output:
+  verdict: { enum: [ok, none] }
+
+budget:
+  max_tokens_per_run: 20000
+  max_runs_per_day: 2
+  timeout: 5m
