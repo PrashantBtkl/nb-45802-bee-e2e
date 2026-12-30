@@ -1,7 +1,7 @@
 schema: bee/v1
 name: run_wait_e2e
 display_name: Run Wait E2E
-version: 0.1.0
+version: 0.1.1
 description: Throwaway task agent for checking that an automatic update waits while a run is in progress. It reads nothing and changes nothing.
 author: { name: Nudgebee }
 
