@@ -1,7 +1,7 @@
 schema: bee/v1
 name: access_gate_e2e
 display_name: Access Gate E2E
-version: 0.1.0
+version: 0.1.1
 description: Throwaway task agent for checking that an update which adds access waits for the admin's consent. Version 0.1.0 reaches nothing; 0.2.0 asks to read Argo CD.
 author: { name: Nudgebee }
 
