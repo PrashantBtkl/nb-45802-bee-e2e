@@ -1,0 +1,8 @@
+triggers:
+  - type: schedule
+    name: yearly
+    params:
+      cron: "0 0 1 7 *"
+      evidence: "Yearly run."
+    dedupe: "yearly"
+    window: 1h
