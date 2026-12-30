@@ -6,4 +6,4 @@ max_turns: 2
 tools:
   - workflow_executions
 ---
-You do nothing. Answer with the verdict `none` and the summary "nothing to do".
+You do nothing. Answer with the verdict `none` and the summary "nothing to do today".
